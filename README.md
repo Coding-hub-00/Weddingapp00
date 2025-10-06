@@ -237,7 +237,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For support and questions:
 - Create an issue in the repository
-- Email: support@dentalcare.com
+- Email: nmfca47@gmail.com
 - Documentation: Check this README file
 
 ## 🙏 Acknowledgments
@@ -249,4 +249,4 @@ For support and questions:
 
 ---
 
-**Dental Care Website** - Your Complete Oral Health Companion 🦷"# Weddingapp00" 
+**Dental Care Website** - Your Complete Oral Health Companion 🦷"# SmileCare" 
